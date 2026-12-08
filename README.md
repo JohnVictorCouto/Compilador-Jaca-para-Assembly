@@ -1,6 +1,6 @@
 # Compilador Jaca para Assembly x86-64
 
-O projeto implementa uma linguagem didática chamada Jaca. Ela pode ser interpretada na JVM ou compilada para NASM x86-64 como um executável Linux autônomo, pronto para o simulador [x86-64 playground](https://app.x64.halb.it/).
+O projeto implementa uma linguagem JACA que pode ser interpretada na JVM ou compilada para NASM x86-64 como um executável Linux autônomo, pronto para o simulador [x86-64 playground](https://app.x64.halb.it/).
 
 ## Visão geral
 
