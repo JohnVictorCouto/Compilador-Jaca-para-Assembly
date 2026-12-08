@@ -1,0 +1,4 @@
+# Lê um inteiro pela entrada padrão no programa compilado.
+read(valor);
+# Imprime o valor que acabou de ser lido.
+print(valor);
